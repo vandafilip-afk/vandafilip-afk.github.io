@@ -60,7 +60,7 @@ h1 span,h2 span { background: var(--glow); background-clip: text; -webkit-backgr
 .platforms span + span { padding-left: 1.2rem; border-left: 1px solid #35445c }
 .platforms .icon { width: 1.2rem; height: 1.2rem }
 .platforms span + span .icon { width: 1.5rem; height: 1.5rem }
-.art { width: 113%; margin-left: -5%; position: relative; pointer-events: none }
+.art { width: 100%; max-width: 38.5rem; margin: -2.5rem auto; position: relative; pointer-events: none }
 .art img { display: block; width: 100%; height: auto }
 .art canvas { position: absolute; top: 0; left: 0; width: 100%; height: auto }
 .art::before { content: ''; position: absolute; inset: -8%; background: radial-gradient(circle closest-side,#0096ff6b,#0096ff52 25%,#0096ff30 50%,#0096ff0f 75%,transparent) 22% 25% / 58% 72% no-repeat,radial-gradient(circle closest-side,#6e1eff80,#6e1eff62 25%,#6e1eff38 50%,#6e1eff12 75%,transparent) 80% 78% / 58% 72% no-repeat }
@@ -165,7 +165,6 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
   .actions a { padding:.85rem 1rem; font-size:.94rem }
   .tabs { gap:.4rem }
   .view-link { padding-inline:.9rem }
-  .art { width: 118%; margin-left:-8% }
   .mobile-layout { gap:2% }
 }
 @media (max-width: 900px) {
@@ -209,7 +208,7 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
   .actions,.platforms { justify-content:center }
   .actions a { padding:.85rem 1rem; border-radius:.7rem }
   .platforms { margin-top:1.35rem; font-size:.88rem }
-  .art { width:110%; margin:1.2rem 0 0 }
+  .art { width:110%; max-width:30rem; margin:1.2rem 0 0 }
   .showcase { padding-bottom:3.3rem }
   .window { border-radius:.9rem }
   .toolbar { padding:0 .4rem; gap:.15rem }

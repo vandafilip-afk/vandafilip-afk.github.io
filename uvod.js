@@ -20,22 +20,23 @@
   ];
 
   // Prvé dva prstence sú zrkadlové, aby bol konečný obrázok vyvážený.
+  // Tretí, zvislý, je o trochu dlhší ako prvé dva.
   // a, b = polomery prstenca, tilt = sklon, rest = kde ikonky nakoniec zastanú.
   const LAYOUTS = {
-    wide: {
-      width: 1500, height: 1000, logo: 430, icon: 146,
+    desktop: {
+      width: 1210, height: 1270, logo: 430, icon: 146,
       rings: [
-        { a: 640, b: 215, tilt: -17 * RAD, rest: [0.386, 2.78, 5.324] },
-        { a: 640, b: 215, tilt: 17 * RAD, rest: [2.756, 0.362, 4.101] },
-        { a: 415, b: 145, tilt: 90 * RAD, rest: [3.142, 5.663, 0.62] }
+        { a: 520, b: 215, tilt: -18 * RAD, rest: [3.871, 2.431, 5.453] },
+        { a: 520, b: 215, tilt: 18 * RAD, rest: [5.554, 0.711, 3.972] },
+        { a: 550, b: 175, tilt: 90 * RAD, rest: [3.142, 5.713, 0.57] }
       ]
     },
-    square: {
-      width: 1000, height: 1000, logo: 350, icon: 158,
+    mobile: {
+      width: 1000, height: 1140, logo: 350, icon: 158,
       rings: [
-        { a: 455, b: 215, tilt: -32 * RAD, rest: [0.737, 3.405, 5.567] },
-        { a: 455, b: 215, tilt: 32 * RAD, rest: [2.405, 6.02, 3.858] },
-        { a: 415, b: 135, tilt: 90 * RAD, rest: [3.142, 5.553, 0.73] }
+        { a: 455, b: 215, tilt: -32 * RAD, rest: [4.261, 2.855, 5.531] },
+        { a: 455, b: 215, tilt: 32 * RAD, rest: [5.164, 0.287, 3.894] },
+        { a: 480, b: 160, tilt: 90 * RAD, rest: [3.142, 5.628, 0.655] }
       ]
     }
   };
@@ -223,7 +224,7 @@
 
   loadImages().then(async images => {
     await art.querySelector('img').decode().catch(() => {});
-    const layout = matchMedia('(max-width: 760px)').matches ? LAYOUTS.square : LAYOUTS.wide;
+    const layout = matchMedia('(max-width: 760px)').matches ? LAYOUTS.mobile : LAYOUTS.desktop;
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
     const ratio = Math.min(devicePixelRatio || 1, 2);
