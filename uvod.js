@@ -9,32 +9,33 @@
   const RAD = Math.PI / 180;
 
   // Poradie ikoniek v súbore ikony.webp.
-  const ICONS = ['posta', 'doklad', 'kalendar', 'whatsapp', 'telegram', 'upozornenie', 'word',
-    'excel', 'json', 'md', 'fotak', 'plan', 'doklady', 'poznamky'];
+  const ICONS = ['posta', 'doklad', 'kalendar', 'whatsapp', 'upozornenie', 'word',
+    'excel', 'fotak', 'plan', 'doklady', 'poznamky'];
 
   // Rozdelenie na prstence, od prvého po posledný.
   const RINGS = [
-    { icons: ['posta', 'kalendar', 'doklad', 'fotak', 'plan'], turns: 1.5, start: 1300 },
-    { icons: ['whatsapp', 'upozornenie', 'word', 'telegram', 'json'], turns: -1.35, start: 2150 },
-    { icons: ['doklady', 'excel', 'poznamky', 'md'], turns: 1.2, start: 3000 }
+    { icons: ['posta', 'kalendar', 'doklad', 'fotak'], turns: 1.5, start: 1300 },
+    { icons: ['whatsapp', 'upozornenie', 'word', 'doklady'], turns: -1.35, start: 2150 },
+    { icons: ['plan', 'excel', 'poznamky'], turns: 1.2, start: 3000 }
   ];
 
+  // Prvé dva prstence sú zrkadlové, aby bol konečný obrázok vyvážený.
   // a, b = polomery prstenca, tilt = sklon, rest = kde ikonky nakoniec zastanú.
   const LAYOUTS = {
     wide: {
-      width: 1500, height: 1000, logo: 430, icon: 132,
+      width: 1500, height: 1000, logo: 430, icon: 140,
       rings: [
-        { a: 640, b: 215, tilt: -17 * RAD, rest: [0.01, 2.152, 3.247, 4.052, 5.48] },
-        { a: 640, b: 215, tilt: 17 * RAD, rest: [0.772, 3.092, 4.165, 5.325, 5.901] },
-        { a: 410, b: 250, tilt: 90 * RAD, rest: [0.119, 2.83, 3.934, 5.571] }
+        { a: 640, b: 215, tilt: -17 * RAD, rest: [3.599, 2.373, 5.271, 6.266] },
+        { a: 640, b: 215, tilt: 17 * RAD, rest: [5.826, 0.769, 4.154, 3.159] },
+        { a: 410, b: 250, tilt: 90 * RAD, rest: [3.142, 5.713, 0.57] }
       ]
     },
     square: {
-      width: 1000, height: 1000, logo: 350, icon: 146,
+      width: 1000, height: 1000, logo: 350, icon: 150,
       rings: [
-        { a: 455, b: 215, tilt: -32 * RAD, rest: [0.195, 2.962, 3.832, 4.325, 5.554] },
-        { a: 455, b: 215, tilt: 32 * RAD, rest: [3.021, 3.89, 4.385, 5.372, 6.116] },
-        { a: 430, b: 235, tilt: 90 * RAD, rest: [0.658, 3.334, 5.338, 6.008] }
+        { a: 455, b: 215, tilt: -32 * RAD, rest: [0.321, 0.93, 2.871, 5.522] },
+        { a: 455, b: 215, tilt: 32 * RAD, rest: [2.821, 2.212, 0.271, 3.903] },
+        { a: 415, b: 235, tilt: 90 * RAD, rest: [3.142, 0.534, 5.75] }
       ]
     }
   };
