@@ -13,6 +13,7 @@
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('uvod-caka');</script>
   <script defer src="uvod.js"></script>
   <script defer src="bobby.js"></script>
+  <script defer src="ukazky.js"></script>
   <script defer src="delivery.js"></script>
 </head>
 <body class="home" id="uvod">
@@ -48,46 +49,47 @@
         </picture>
       </div>
     </section>
-    <section class="showcase wrap" id="ukazky" aria-label="Ukážky aplikácie Bobby pre Windows">
+    <section class="showcase wrap" id="ukazky" aria-label="Ukážka používania Bobbyho v počítači">
       <div class="window">
         <div class="toolbar">
-          <nav class="tabs" aria-label="Obrazovky aplikácie"><a href="assets/01-dorucene-email.png" data-caption="V správe s termínom stretnutia môžete rovno začať písať odpoveď alebo si vytvoriť úlohu." class="view-link" aria-current=true><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6 8.5-6"/></svg><span>Doručené</span></a>
-<a href="assets/02-dorucene-faktura.png" data-caption="Sumu, splatnosť aj variabilný symbol si môžete porovnať s originálom faktúry." class="view-link" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg><span>Faktúry</span></a>
-<a href="assets/03-ulohy-kalendar.png" data-caption="Pri úlohe v kalendári vidíte termín, stav a odkaz na súvisiaci doklad." class="view-link" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M7 2v5m10-5v5M3 10h18M8 14h.2m3.8 0h.2m3.8 0h.2M8 17.5h.2m3.8 0h.2"/></svg><span>Kalendár</span></a>
-<a href="assets/04-na-schvalenie-editor.png" data-caption="Pred schválením môžete upraviť text, skontrolovať adresáta a priložiť súbor. Odoslanie je samostatný krok." class="view-link" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7"/><path d="m9 15 1-4L19 2l3 3-9 9zM17 4l3 3"/></svg><span>Odpovede</span></a>
-<a href="assets/05-nastavenia-ai-sukromie.png" data-caption="V nastaveniach môžete skontrolovať a odvolať súhlas so spracovaním údajov cez AI." class="view-link" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h4m4 0h8M4 12h10m4 0h2M4 18h2m4 0h10"/><circle cx="10" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>Nastavenia</span></a>
-</nav>
+          <nav class="tabs" aria-label="Časti ukážky"><a href="assets/ukazky/pc-dorucene.webp" class="view-link" aria-current=true><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6 8.5-6"/></svg><span>Odpoveď</span></a>
+<a href="assets/ukazky/pc-cennik.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v7l10 10 8-8L11 3H4a1 1 0 0 0-1 1Z"/><path d="M7.5 7.5h.02"/></svg><span>Cenník</span></a>
+<a href="assets/ukazky/pc-doklady.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5v19l2.3-1.6 2.4 1.6 2.3-1.6 2.3 1.6 2.4-1.6 2.3 1.6v-19zM9 8h6m-6 4h6"/></svg><span>Doklady</span></a>
+<a href="assets/ukazky/pc-podklady.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M12 11v7m-3-3 3 3 3-3"/></svg><span>Účtovník</span></a>
+<a href="assets/ukazky/pc-plan.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 1.5 1.5L7.5 4M11 6h10M3 13l1.5 1.5L7.5 11M11 13h10M11 20h10M4 20h2"/></svg><span>Plán</span></a>
+<a href="assets/ukazky/pc-ulohy.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M7 2v5m10-5v5M3 10h18M8 14h.2m3.8 0h.2m3.8 0h.2M8 17.5h.2m3.8 0h.2"/></svg><span>Úlohy</span></a>
+<a href="assets/ukazky/pc-chat.webp" class="view-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg><span>Chat</span></a></nav>
+          <button class="prehrat" type="button" data-stav="pauza" title="Zastaviť ukážku" aria-label="Zastaviť ukážku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path class="i-pauza" d="M8 5v14m8-14v14"/><path class="i-hrat" d="m8 5 11 7-11 7z"/><path class="i-znova" d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5"/></svg></button>
           <button class="expand" title="Zväčšiť ukážku" aria-label="Zväčšiť ukážku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button>
         </div>
-        <a class="shot" href="assets/01-dorucene-email.png" aria-label="Zväčšiť ukážku obrazovky">
-          <img width="1697" height="886" src="assets/01-dorucene-email.png" alt="Bobby pre Windows – Doručené">
-        </a>
+        <div class="priebeh" aria-hidden="true"><i></i></div>
+        <div class="shot" role="img" aria-label="Animovaná ukážka Bobbyho v počítači: od prijatého e-mailu cez návrh odpovede s cenami z cenníka až po potvrdenie a odoslanie. Potom cenník, doklady, podklady pre účtovníka, plán, úlohy a chat.">
+          <img width="2048" height="1248" src="assets/ukazky/pc-dorucene.webp" alt="" loading="lazy">
+        </div>
       </div>
-      <div class="caption"><p aria-live="polite">V správe s termínom stretnutia môžete rovno začať písať odpoveď alebo si vytvoriť úlohu.</p><small>Ukážka s testovacími údajmi</small></div>
+      <div class="caption"><p>Príde nový dopyt. Bobby ho zaradí medzi správy, na ktoré treba odpovedať.</p><small>Mená, firmy aj sumy sú vymyslené</small></div>
     </section>
     <section class="mobile-band" id="mobil">
       <div class="wrap mobile-layout">
         <div class="mobile-copy">
           <div class="eyebrow"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Bobby Mobile</div>
-          <h2>Doklady a snímky<br><span>rovno z terénu.</span></h2>
-          <p>S Bobbym pre Android odfotíte bloček z nákupu, faktúru od dodávateľa aj poznámky zo stretnutia. Môžete si vybrať aj snímku z galérie.</p>
-          <p>Bobby prečíta text na faktúrach a bločkoch a vyplní údaje za vás. Pred uložením ich skontrolujete a prípadné chyby opravíte.</p>
-          <div class="examples" role="group" aria-label="Ukážka v telefóne">
-            <button data-example="invoice" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg>Faktúra</button>
-            <button data-example="receipt" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7"/><path d="m9 15 1-4L19 2l3 3-9 9zM17 4l3 3"/></svg>Bloček</button>
-            <button data-example="photo" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v10q0 1-2 1H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg>Snímka</button>
+          <h2>Celá kancelária<br><span>vo vrecku.</span></h2>
+          <p>S Bobbym pre Android odpoviete zákazníkovi, skontrolujete ceny alebo odfotíte bloček priamo na stavbe či v dielni.</p>
+          <p>V telefóne máte poštu, doklady, cenník, plán, kalendár, poznámky aj chat. Každý údaj aj odpoveď pred uložením či odoslaním skontrolujete vy.</p>
+          <div class="examples" role="group" aria-label="Časti ukážky v telefóne">
+            <button type="button" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6 8.5-6"/></svg>E-mail</button>
+            <button type="button" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v7l10 10 8-8L11 3H4a1 1 0 0 0-1 1Z"/><path d="M7.5 7.5h.02"/></svg>Cenník</button>
+            <button type="button" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v10q0 1-2 1H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg>Doklad</button>
+            <button type="button" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M7 2v5m10-5v5M3 10h18M8 14h.2m3.8 0h.2m3.8 0h.2M8 17.5h.2m3.8 0h.2"/></svg>Plán</button>
           </div>
-          <p class="example-info" aria-live="polite">Z faktúry získate dodávateľa, číslo dokladu, sumu a splatnosť. Ku dňu úhrady si môžete vytvoriť úlohu s pripomienkou.</p>
+          <p class="example-info">Na domovskej obrazovke vidíte, čo na vás čaká. Ťuknete na Poštu.</p>
         </div>
-        <figure class="phone" aria-label="Ilustračná ukážka aplikácie Bobby Mobile">
-          <div class="phone-top"><img src="assets/logo.png" width="46" height="46" alt="">Bobby <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10a7 7 0 0 1 14 0c0 6 2 6 2 7H3c0-1 2-1 2-7m5 10q2 3 4 0"/></svg></div>
-          <div class="phone-body">
-            <h3>Nový doklad</h3>
-            <div class="receipt"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg><div><b>Faktúra TEST-2026-001</b><small>Ukážkový doklad</small></div></div>
-            <dl><dt>Dodávateľ</dt><dd>Modrá kocka TEST, s. r. o.</dd><dt>Na úhradu</dt><dd>246,00 €</dd><dt>Splatnosť</dt><dd>13. 11. 2026</dd></dl>
-            <div class="remind"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>Vytvoriť úlohu k dokladu</div>
+        <figure class="phone">
+          <div class="phone-body" role="img" aria-label="Animovaná ukážka Bobbyho v telefóne: odpoveď na e-mail a jej odoslanie po potvrdení, cenník, odfotenie bločku, plán a kalendár.">
+            <img width="428" height="928" src="assets/ukazky/mob-domov.webp" alt="" loading="lazy">
           </div>
-          <figcaption>Dnes <span>Kalendár</span><span>Prehľad</span></figcaption>
+          <div class="priebeh" aria-hidden="true"><i></i></div>
+          <button class="prehrat" type="button" data-stav="pauza" title="Zastaviť ukážku" aria-label="Zastaviť ukážku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path class="i-pauza" d="M8 5v14m8-14v14"/><path class="i-hrat" d="m8 5 11 7-11 7z"/><path class="i-znova" d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5"/></svg></button>
         </figure>
       </div>
     </section>
@@ -256,21 +258,9 @@
     <div><h2>Kontakt</h2><p>Filip Vanda</p><a href="mailto:vandafilip@gmail.com">vandafilip@gmail.com</a></div>
     <div><h2>Informácie</h2><a href="privacy.html">Ochrana osobných údajov</a><a href="terms.html">Podmienky používania</a></div>
   </div></footer>
-  <template id="receipt">
-    <h3>Nový doklad</h3>
-    <div class="receipt"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg><div><b>Pokladničný bloček</b><small>Ukážkový doklad</small></div></div>
-    <dl><dt>Predajca</dt><dd>Papiernictvo TEST</dd><dt>Celková suma</dt><dd>18,40 €</dd><dt>Dátum nákupu</dt><dd>10. 12. 2026</dd></dl>
-    <div class="remind"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>Údaje po kontrole</div>
-  </template>
-  <template id="photo">
-    <h3>Nová snímka</h3>
-    <div class="photo-preview"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v10q0 1-2 1H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg><span>Fotografia z terénu</span></div>
-    <div class="source"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v10q0 1-2 1H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg>Fotoaparát</div>
-    <div class="source"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Galéria telefónu</div>
-  </template>
   <dialog aria-labelledby="screen-title">
     <div class="dialog-bar"><strong id="screen-title">Doručené</strong><button class="close" aria-label="Zavrieť ukážku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
-    <div class="zoom-area"><img alt="Zväčšená ukážka" width="1697" height="886"></div>
+    <div class="zoom-area"><img alt="Zväčšená ukážka" width="2048" height="1248"></div>
     <div class="pager"><button class="prev">Predchádzajúca</button><span aria-live="polite"></span><button class="next">Ďalšia</button></div>
   </dialog>
 </body>

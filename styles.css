@@ -77,9 +77,7 @@ h1 span,h2 span { background: var(--glow); background-clip: text; -webkit-backgr
 .view-link[aria-current] { color: var(--cyan); border-color: currentColor; background: linear-gradient(transparent,#3cadff11) }
 .expand,.close,.menu-toggle { width: 2.6rem; height: 2.6rem; justify-content: center; align-items: center; border-radius: .6rem; color: #c7d7f0 }
 .expand:hover,.close:hover,.menu-toggle:hover { background: #234169; color: white }
-.shot { display:block; cursor: zoom-in }
-.shot:focus-visible { outline-offset:-4px }
-.shot img { width:100% }
+.shot { position:relative; aspect-ratio:2048/1248; overflow:hidden; background:#0a1426; cursor: zoom-in }
 .caption { gap: 1.2rem; margin-top: 1.45rem; color: var(--muted); justify-content: space-between; min-height: 3.2rem; align-items: baseline }
 .caption p { max-width: 46rem }
 .caption small { color:#9dacca; font-size: .9rem; flex-shrink: 0 }
@@ -88,7 +86,7 @@ dialog::backdrop { background: #010514e8; backdrop-filter: blur(7px) }
 .dialog-bar,.pager { padding: .55rem 1.1rem; background: var(--panel); justify-content: space-between; gap: .5rem }
 .zoom-area { overflow: auto; max-height: 74dvh; scrollbar-color: #ab8bea #1d2c50 }
 .zoom-area img { width: 100%; min-width: 54rem; max-width: none; cursor: zoom-in }
-.zoom-area.full img { width: max(100%, 1697px); cursor: zoom-out }
+.zoom-area.full img { width: max(100%, 2048px); cursor: zoom-out }
 .pager button { padding: .5rem 1rem; background: #1b3050; font-size: .93rem }
 .pager span { color: var(--muted); font-size: .9rem }
 .mobile-band,.footer { background: #0a142a; border-block: 1px solid #203150 }
@@ -100,26 +98,21 @@ h2 { font-size: clamp(2.4rem,4vw,3.8rem); font-weight: 680 }
 .examples button { border-radius:.64rem; padding: .7rem 1.05rem; font-size: .95rem }
 .examples [aria-pressed=true] { border-color: var(--cyan); background: #143658; color: var(--cyan) }
 .mobile-copy .example-info { font-size: 1rem; color:#d5e0f4; min-height:5.1rem; max-width: 32rem }
-.phone { justify-self: center; width:min(21rem,100%); background: #09172f; border: 6px solid #18253e; border-radius: 2.4rem; box-shadow: 0 0 0 1px #526384,0 2rem 5rem #0005,inset 0 0 0 3px #030816; padding: 1.6rem 1.14rem 1.35rem; font-size: .96rem }
-.phone-top,.remind,.receipt,.source,.phone figcaption { display: flex; align-items: center; gap: .58rem }
-.phone-top { font-size: 1.25rem; font-weight: 670; letter-spacing: -.035em }
-.phone-top img { width: 2rem }
-.phone-top .icon { margin-left:auto; color:var(--cyan) }
-.phone h3 { font-size: 1.5rem; margin: 1.4rem 0 1rem }
-.phone-body { min-height: 26.4rem }
-.receipt,.source,.phone dd,.photo-preview { background: #132849; border: 1px solid #544578; border-radius: .7rem; padding: .75rem }
-.receipt .icon { width: 1.65rem; height: 1.65rem; color:var(--cyan) }
-.receipt b,.receipt small { display:block; font-size: .87rem }
-.receipt small,.phone dt { color: var(--muted); font-size:.84rem }
-.phone dt { margin:.72rem 0 .22rem }
-.phone dd { padding:.49rem .75rem; font-weight: 550; font-size: .92rem }
-.remind { margin: 1.25rem 0; font-size: .87rem; color:#cdf7ff }
-.remind .icon { background: var(--cyan); color:var(--bg); border-radius: .3rem; padding: .13rem; stroke-width: 3 }
-.phone figcaption { border-top: 1px solid #2d4362; padding: 1rem .5rem 0; justify-content: space-between; font-size:.86rem; color:var(--cyan) }
-.phone figcaption span { color: var(--muted) }
-.photo-preview { display: grid; justify-items: center; align-content:center; gap: 1rem; height: 12rem; margin-bottom:1rem; background: linear-gradient(145deg,#244178,#172444) }
-.photo-preview .icon { width: 3rem; height: 3rem; color: var(--cyan) }
-.source { margin:.6rem 0 }
+.phone { position:relative; justify-self:center; width:min(20.5rem,100%); background:#09172f; border:6px solid #18253e; border-radius:2.7rem; box-shadow:0 0 0 1px #526384,0 2rem 5rem #0005; margin-bottom:3.4rem }
+.phone-body { position:relative; aspect-ratio:328/711; overflow:hidden; border-radius:2.35rem; background:#0a1426 }
+.phone-body img,.shot img { display:block; width:100%; height:100%; object-fit:cover; object-position:0 0 }
+.shot canvas,.phone-body canvas { position:absolute; inset:0; width:100%; height:100%; opacity:0 }
+.hotova canvas { opacity:1 }
+.prehrat { display:none; flex-shrink:0; width:2.6rem; height:2.6rem; justify-content:center; align-items:center; border-radius:50%; border:1px solid #405072; background:#10233f; color:#d3e6ff }
+.js .prehrat { display:flex }
+.prehrat:hover { background:#1b3f69; color:white }
+.prehrat .icon { width:1.1rem; height:1.1rem }
+.prehrat path { display:none }
+.prehrat[data-stav=pauza] .i-pauza,.prehrat[data-stav=hrat] .i-hrat,.prehrat[data-stav=znova] .i-znova { display:inline }
+.priebeh { height:3px; background:#1b2c4b; overflow:hidden }
+.priebeh i { display:block; height:100%; background:var(--glow); transform:scaleX(0); transform-origin:0 0 }
+.phone .priebeh { position:absolute; left:3.4rem; right:.6rem; bottom:-2.75rem; border-radius:3px }
+.phone .prehrat { position:absolute; left:0; bottom:-3.9rem }
 .faq { display: grid; grid-template-columns: 36% 1fr; gap: 5%; padding-block: 6rem }
 .faq h2 { font-size: clamp(2rem,3.2vw,3rem) }
 details { border-bottom: 1px solid var(--line); padding-block: 1.3rem }
@@ -292,4 +285,21 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
 .home .caption small { color:#c3d0e6 }
 @media (max-width: 760px) {
   .home::before { background-size:900px,46rem,46rem,48rem,46rem; background-position:50% 0,60% -5rem,70% 36%,30% 73%,40% 99% }
+}
+/* Ukážky používania */
+.toolbar { gap:.5rem }
+.toolbar .tabs { flex:1 }
+.toolbar .view-link { padding-inline:clamp(.45rem,.95vw,1.1rem); font-size:.96rem }
+.home .example-info { min-height:5.4rem }
+@media (max-width: 760px) {
+  .toolbar { gap:.15rem }
+  .toolbar .view-link { padding-inline:.15rem }
+  .toolbar .prehrat { width:2.2rem; height:2.2rem }
+  .shot { aspect-ratio:1/1.02 }
+  .caption p { min-height:4.8em }
+  .phone { width:min(18.5rem,100%) }
+}
+@media (max-width: 385px) {
+  .examples { gap:.35rem }
+  .examples button { font-size:.82rem }
 }
