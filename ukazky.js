@@ -11,7 +11,7 @@
     sirka: 996, vyska: 607, kurzor: 'sipka',
     kapitoly: [
       [
-        { i: 'pc-dorucene', d: 4.6, k: 'Príde nový dopyt. Bobby ho zaradí medzi správy, na ktoré treba odpovedať.', z: [180, 60, 806, 491], m: [190, 118, 330, 330],
+        { i: 'pc-dorucene', d: 4.6, k: 'Príde nový dopyt. Bobby ho zaradí medzi správy, na ktoré treba odpovedať.', z: [180, 0, 806, 500], m: [190, 118, 330, 330],
           p: [[0, 640, 430], [4.4, 700, 330]], r: [[1.7, 4.4, 201, 184, 763, 62]],
           o: [{ s: [204, 190, 1, 50], na: [204, 184, 762, 66], do: 1.4 }, { s: [655, 261, 160, 60], na: [655, 187.5, 160, 60], do: 99, od: 1.4 }] },
         { i: 'pc-dorucene', d: 2.8, k: 'Kliknete na Pripraviť odpoveď.', z: [440, 120, 550, 335], m: [560, 130, 300, 300],
@@ -37,19 +37,19 @@
         { i: 'pc-cennik', d: 5.2, k: 'Cenník nahráte z Excelu alebo zo súboru CSV. Bobby z neho prečíta položky a ceny.', z: [0, 0, 996, 607], m: [560, 10, 430, 330],
           p: [[0, 700, 300], [1.2, 894, 43], [1.7, 894, 43, 1], [3.4, 960, 330]], r: [[.8, 2.1, 827, 24, 134, 37]],
           o: [{ s: [203, 180, 1, 340], na: [203, 173, 754, 360], do: 4.4, riadky: [[1.9, 173, 208], [2.1, 208, 244], [2.3, 244, 280], [2.5, 280, 316], [2.7, 316, 352], [2.9, 352, 388], [3.1, 388, 424], [3.3, 424, 460], [3.5, 460, 497], [3.7, 497, 533]] }] },
-        { i: 'pc-cennik', d: 5, k: 'Pri každej položke vidíte kód, jednotku a cenu bez DPH aj s DPH. Ľahko ju nájdete aj cez hľadanie.', z: [185, 65, 800, 420], m: [190, 70, 420, 330],
+        { i: 'pc-cennik', d: 5, k: 'Pri každej položke vidíte kód, jednotku a cenu bez DPH aj s DPH. Ľahko ju nájdete aj cez hľadanie.', z: [185, 0, 800, 487], m: [190, 8, 420, 428],
           p: [[0, 960, 330], [1.2, 420, 95], [2.8, 420, 190], [4.4, 860, 190]], r: [[.9, 2.4, 195, 78, 764, 33], [2.6, 4.8, 200, 173, 756, 36]] }
       ],
       [
-        { i: 'pc-doklady', d: 4.6, k: 'Vidíte, čo treba zaplatiť, komu a dokedy.', z: [180, 60, 806, 491], m: [188, 70, 450, 390],
+        { i: 'pc-doklady', d: 4.6, k: 'Vidíte, čo treba zaplatiť, komu a dokedy.', z: [180, 0, 806, 500], m: [188, 12, 450, 459],
           p: [[0, 700, 480], [1.6, 540, 298], [3.6, 480, 334], [4.1, 480, 334, 1]], r: [[.7, 2.4, 194, 80, 780, 61], [2.5, 4.4, 200, 278, 430, 172]] },
         { i: 'pc-doklady', d: 4.8, k: 'Pri doklade nájdete splatnosť, variabilný symbol aj sumu s DPH.', z: [480, 235, 506, 372], m: [655, 245, 320, 330],
           p: [[0, 480, 334], [1.4, 930, 390], [4, 930, 490]], r: [[1, 4.4, 664, 371, 290, 148]] },
-        { i: 'pc-doklady', d: 3.8, k: 'Úhradu v Bobbym iba zaznačíte. Platíte vždy vy vo svojej banke.', z: [480, 235, 506, 372], m: [655, 265, 320, 330],
+        { i: 'pc-doklady', d: 3.8, k: 'Úhradu v Bobbym iba zaznačíte. Platíte vždy vy vo svojej banke.', z: [480, 235, 506, 372], m: [655, 250, 320, 330],
           p: [[0, 930, 490], [1.4, 812, 553], [2.2, 812, 553, 1]], r: [[1, 3.6, 665, 534, 292, 37]] }
       ],
       [
-        { i: 'pc-podklady', d: 4.4, k: 'Vyberiete obdobie a Bobby zhromaždí doklady na jednom mieste.', z: [180, 0, 806, 491], m: [188, 70, 420, 350],
+        { i: 'pc-podklady', d: 4.4, k: 'Vyberiete obdobie a Bobby zhromaždí doklady na jednom mieste.', z: [180, 0, 806, 491], m: [188, 6, 420, 428],
           p: [[0, 500, 380], [1.3, 248, 119], [1.8, 248, 119, 1]], r: [[.8, 2.3, 192, 103, 112, 31]],
           o: [{ s: [203, 200, 1, 200], na: [203, 196, 762, 210], do: 4, riadky: [[2, 196, 231], [2.2, 231, 266], [2.4, 266, 301], [2.6, 301, 336], [2.8, 336, 371], [3, 371, 406]] }] },
         { i: 'pc-podklady', d: 4.8, k: 'Prehľad v Exceli aj pôvodné doklady uložíte do jedného súboru. Účtovníkovi ho odovzdáte vy.', z: [180, 145, 806, 400], m: [560, 260, 420, 270],
@@ -60,11 +60,11 @@
           p: [[0, 600, 420], [3, 340, 250]] },
         { i: 'pc-domov-svetlo', d: 2.6, k: 'Domov ukáže celý deň: plán, poštu, doklady, úlohy, odpovede na schválenie aj chat.', z: [0, 0, 996, 607], m: [195, 70, 520, 520],
           p: [[0, 340, 250], [1, 330, 210], [1.8, 330, 210, 1]], r: [[.6, 2.4, 201, 76, 247, 248]] },
-        { i: 'pc-plan', d: 5.6, k: 'Plán zoradí odpovede, platby a úlohy podľa dní. Vybavené veci označíte ako hotové.', z: [180, 60, 806, 491], m: [188, 120, 535, 420],
+        { i: 'pc-plan', d: 5.6, k: 'Plán zoradí odpovede, platby a úlohy podľa dní. Vybavené veci označíte ako hotové.', z: [180, 0, 806, 500], m: [188, 8, 535, 545],
           p: [[0, 330, 210], [1.6, 648, 160], [3.4, 602, 254], [4.6, 860, 172]], r: [[1, 2.6, 194, 128, 518, 152], [2.8, 4.2, 575, 193, 56, 74], [4.3, 5.4, 749, 128, 219, 88]] }
       ],
       [
-        { i: 'pc-ulohy', d: 4.4, k: 'Úlohy a termíny máte v prehľadnom kalendári.', z: [180, 0, 806, 491], m: [192, 95, 500, 380],
+        { i: 'pc-ulohy', d: 4.4, k: 'Úlohy a termíny máte v prehľadnom kalendári.', z: [180, 0, 806, 491], m: [192, 112, 500, 380],
           p: [[0, 620, 520], [2, 445, 324], [3.2, 445, 324, 1]], r: [[1.4, 4.2, 411, 295, 68, 54]] },
         { i: 'pc-ulohy', d: 4.4, k: 'Po kliknutí vidíte podrobnosti a termín môžete upraviť.', z: [380, 80, 600, 366], m: [700, 95, 285, 290],
           p: [[0, 445, 324], [1.6, 880, 340], [2.6, 880, 340, 1]], r: [[1.2, 4.2, 827, 324, 107, 31]] }

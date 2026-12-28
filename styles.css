@@ -299,7 +299,16 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
   .caption p { min-height:4.8em }
   .phone { width:min(18.5rem,100%) }
 }
+@media (min-width: 761px) and (max-width: 960px) {
+  .toolbar .view-link { font-size:.9rem }
+  .toolbar .view-link .icon { display:none }
+}
+.examples button { white-space:nowrap }
+@media (max-width: 530px) {
+  .home .examples button .icon { display:none }
+}
 @media (max-width: 385px) {
   .examples { gap:.35rem }
-  .examples button { font-size:.82rem }
+  .examples button { font-size:.86rem }
+  .toolbar .expand { display:none }
 }
