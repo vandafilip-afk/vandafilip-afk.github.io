@@ -270,22 +270,28 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
   .scene { margin-top:1.8rem }
   .motion { top:-1.1rem; width:2.1rem; height:2.1rem }
 }
-/* Nočná obloha v pozadí úvodnej stránky. Obrázky sú na čiernom podklade,
-   režim screen z nich do pozadia prenesie iba svetlo hviezd a hmlovín. */
-.home { position:relative }
-.home::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; background-color:var(--bg); background-blend-mode:screen;
-  background-image:url(assets/obloha/hviezdy.webp),url(assets/obloha/hmlovina-tyrkysova.webp),url(assets/obloha/hmlovina-ruzova.webp),url(assets/obloha/hmlovina-fialova.webp),url(assets/obloha/hmlovina-ruzova.webp);
-  background-repeat:repeat,no-repeat,no-repeat,no-repeat,no-repeat;
-  background-size:1000px,84rem,80rem,84rem,78rem;
-  background-position:50% 0,calc(50% - 34rem) -3rem,calc(50% + 30rem) 40%,calc(50% + 26rem) 78%,calc(50% - 34rem) 100% }
-.home .mobile-band,.home .footer { background:#0a142aa8 }
-/* Tmavý závoj okolo písmen, aby text ostal čitateľný aj nad hmlovinou. */
-.home main :is(p,small,h3,summary,.platforms) { text-shadow:0 0 .2em var(--bg),0 0 .35em var(--bg),0 0 .6em var(--bg),0 0 1em var(--bg),0 0 1.6em var(--bg) }
-.home main :is(.window,.phone,.actions,.mobile-copy) * { text-shadow:none }
-.home .caption small { color:#c3d0e6 }
+/* Zábery vesmíru v pozadí úvodnej stránky. Pozadie stojí, obsah sa posúva nad ním.
+   Za textom je tmavý závoj, v medzerách medzi sekciami vyniknú samotné zábery. */
+.pozadie { position:fixed; inset:0 0 auto; height:100vh; height:100lvh; z-index:-1; overflow:hidden; background:var(--bg); pointer-events:none }
+.pozadie img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+.home { background:none }
+.home main { overflow-x:clip }
+.home main > section { position:relative; isolation:isolate; border:0; background:none }
+.home main > section::before { content:''; position:absolute; z-index:-1; inset:-9rem calc(50% - 50vw); pointer-events:none;
+  background:linear-gradient(transparent,#060d1e6b 3.5rem,#060d1ed9 9rem,#060d1ed9 calc(100% - 9rem),#060d1e6b calc(100% - 3.5rem),transparent) }
+.home main > .hero::before { top:0; background:linear-gradient(#060d1eb8 calc(100% - 9rem),#060d1e6b calc(100% - 3.5rem),transparent) }
+.home main > .reklama { padding-block:4rem }
+.medzera { height:115vh; height:115svh; display:flex; align-items:flex-end; justify-content:center; padding-bottom:12rem }
+.medzera p { padding:.5rem 1.1rem; border-radius:.9rem; background:#060d1ec4; text-align:center; font-size:.95rem; font-weight:600; line-height:1.4 }
+.medzera small { display:block; font-size:.78rem; font-weight:400; color:#cbd7ea }
+.home .footer { background:#0a142aeb }
+.home .footer .autori { grid-column:1/-1; font-size:.8rem; line-height:1.55; color:#a4b4cd; max-width:62rem }
 @media (max-width: 760px) {
-  .home::before { background-size:900px,46rem,46rem,48rem,46rem; background-position:50% 0,60% -5rem,70% 36%,30% 73%,40% 99% }
+  .home main > section::before { inset-block:-6rem; background:linear-gradient(transparent,#060d1e6b 2.5rem,#060d1ed9 6rem,#060d1ed9 calc(100% - 6rem),#060d1e6b calc(100% - 2.5rem),transparent) }
+  .home main > .hero::before { top:0; background:linear-gradient(#060d1eb8 calc(100% - 6rem),#060d1e6b calc(100% - 2.5rem),transparent) }
+  .medzera { height:100vh; height:100svh; padding-bottom:8.5rem }
 }
+.home .caption small { color:#c3d0e6 }
 /* Ukážky používania */
 .toolbar { gap:.5rem }
 .toolbar .tabs { flex:1 }

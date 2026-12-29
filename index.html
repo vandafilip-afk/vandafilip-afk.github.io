@@ -14,9 +14,14 @@
   <script defer src="uvod.js"></script>
   <script defer src="bobby.js"></script>
   <script defer src="ukazky.js"></script>
+  <script defer src="pozadie.js"></script>
   <script defer src="delivery.js"></script>
 </head>
 <body class="home" id="uvod">
+  <div class="pozadie" aria-hidden="true"><picture>
+    <source media="(max-width: 760px)" srcset="assets/vesmir/orion-mobil.webp">
+    <img src="assets/vesmir/orion.webp" alt="" decoding="async" fetchpriority="low">
+  </picture></div>
   <a class="skip-link" href="#main">Prejsť na obsah</a>
   <header class="mast">
     <div class="wrap mast-inner">
@@ -49,6 +54,7 @@
         </picture>
       </div>
     </section>
+    <div class="medzera" data-zaber="orion"><p>Hmlovina v Orióne<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="showcase wrap" id="ukazky" aria-label="Ukážka používania Bobbyho v počítači">
       <div class="window">
         <div class="toolbar">
@@ -69,6 +75,7 @@
       </div>
       <div class="caption"><p>Príde nový dopyt. Bobby ho zaradí medzi správy, na ktoré treba odpovedať.</p><small>Takto bude Bobby fungovať. Mená, firmy aj sumy sú vymyslené.</small></div>
     </section>
+    <div class="medzera" data-zaber="carina"><p>Komplex hmlovín Carina<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="mobile-band" id="mobil">
       <div class="wrap mobile-layout">
         <div class="mobile-copy">
@@ -93,6 +100,7 @@
         </figure>
       </div>
     </section>
+    <div class="medzera" data-zaber="utesy"><p>Kozmické útesy v súhvezdí Carina<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="business wrap" id="podnikanie">
       <div>
         <h2 class="slogan">Viac času na Vaše podnikanie, <span>alebo viac času stráveného s rodinou.</span></h2>
@@ -243,6 +251,7 @@
         <article><h3>Pred uzávierkou a daňovým priznaním</h3><p>Keď si účtovník vypýta doklad ku konkrétnemu výdavku, viete sa vrátiť k pôvodnej faktúre, bločku aj súvisiacej komunikácii. Doklady za zvolené obdobie uložíte aj s prehľadom v Exceli do jedného súboru a odovzdáte účtovníkovi.</p></article>
       </div>
     </section>
+    <div class="medzera" data-zaber="stred-galaxie"><p>Stred našej Galaxie<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="faq wrap" id="otazky">
       <h2>Časté otázky</h2>
       <div class="questions">
@@ -255,6 +264,7 @@
         <details><summary>Ako získam prístup k aplikácii?</summary><p>Bobby je osobná aplikácia pre Windows a Android s obmedzeným prístupom. Verejná registrácia je uzavretá. V prípade záujmu <a href="#kontakt">kontaktujte prevádzkovateľa</a>.</p></details>
       </div>
     </section>
+    <div class="medzera" data-zaber="fornax-a"><p>Galaxia Fornax A<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="reklama wrap" id="reklama" aria-labelledby="reklama-title">
       <div>
         <h2 id="reklama-title">Kam s <span>ďalším bločkom?</span></h2>
@@ -266,6 +276,7 @@
         <button class="reklama-hrat" type="button" aria-label="Prehrať reklamu o bločku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3.500 20.500 12 7 20.500Z"/></svg></button>
       </div>
     </section>
+    <div class="medzera" data-zaber="zrod-hviezd"><p>Zrod hviezd v Orióne<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="reklama reklama-zrkadlo wrap" id="reklama-dopyt" aria-labelledby="reklama-dopyt-title">
       <div>
         <h2 id="reklama-dopyt-title">Prišiel dopyt <span>a máte plné ruky práce?</span></h2>
@@ -277,6 +288,7 @@
         <button class="reklama-hrat" type="button" aria-label="Prehrať reklamu o dopyte"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3.500 20.500 12 7 20.500Z"/></svg></button>
       </div>
     </section>
+    <div class="medzera" data-zaber="magellanov-oblak"><p>Veľký Magellanov oblak<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
     <section class="reklama wrap" id="reklama-koniec-mesiaca" aria-labelledby="reklama-mesiac-title">
       <div>
         <h2 id="reklama-mesiac-title">Koniec mesiaca <span>a&nbsp;podklady pre účtovníčku?</span></h2>
@@ -288,11 +300,13 @@
         <button class="reklama-hrat" type="button" aria-label="Prehrať reklamu o konci mesiaca"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3.500 20.500 12 7 20.500Z"/></svg></button>
       </div>
     </section>
+    <div class="medzera" data-zaber="abell"><p>Kopa galaxií Abell 3128<small>Teleskop Roman · NASA, STScI, Caltech/IPAC</small></p></div>
   </main>
   <footer class="footer" id="kontakt"><div class="wrap footer-inner">
     <a class="brand" href="index.html" aria-label="Bobby – úvodná stránka"><img src="assets/logo.png" width="46" height="46" alt="">Bobby</a>
     <div><h2>Kontakt</h2><p>Filip Vanda</p><a href="mailto:vandafilip@gmail.com">vandafilip@gmail.com</a></div>
     <div><h2>Informácie</h2><a href="privacy.html">Ochrana osobných údajov</a><a href="terms.html">Podmienky používania</a></div>
+    <p class="autori">Zábery vesmíru v pozadí: NASA, STScI, Caltech/IPAC, vesmírny teleskop Nancy Grace Roman. Spracovanie: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC). Zábery sú orezané. NASA ani STScI Bobbyho nepodporujú ani neodporúčajú.</p>
   </div></footer>
   <dialog aria-labelledby="screen-title">
     <div class="dialog-bar"><strong id="screen-title">Doručené</strong><button class="close" aria-label="Zavrieť ukážku"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
