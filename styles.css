@@ -325,6 +325,10 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
 .js .reklama-hrat[hidden] { display:none }
 .reklama-hrat:hover { background:#8deeff }
 .reklama-hrat .icon { width:2.1rem; height:2.1rem }
+.reklama-zvuk { position:absolute; right:.7rem; top:.7rem; display:flex; align-items:center; gap:.45rem; min-height:2.75rem; padding:.4rem .95rem .4rem .75rem; border:1px solid #5b7bb0; border-radius:2rem; color:#fff; background:#0a1426e0; font-family:inherit; font-size:.95rem; font-weight:600; line-height:1; cursor:pointer }
+.reklama-zvuk[hidden] { display:none }
+.reklama-zvuk:hover { background:#1b3357 }
+.reklama-zvuk .icon { width:1.35rem; height:1.35rem }
 @media (max-width: 760px) {
   .reklama { display:block; padding-block:0 4rem }
   .reklama-video { width:min(19rem,100%); margin:2rem auto 0 }
