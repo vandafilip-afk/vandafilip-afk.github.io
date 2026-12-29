@@ -5,6 +5,7 @@
 
    Krok: i obrázok, d trvanie, k popis, z priblíženie, m priblíženie na úzkej obrazovke,
    p kurzor [čas, x, y, klik], r zvýraznenie [od, do, x, y, š, v],
+   h písanie do hľadania [text, x, y, od], u stlmenie toho, čo hľadaniu nezodpovedá [od, x, y, š, v],
    o zakrytie, ktoré v čase zmizne: {s: odkiaľ, na: kam, do: čas, riadky}, konec: správa po odoslaní. */
 (() => {
   const PC = {
@@ -34,7 +35,7 @@
         { i: 'pc-potvrdenie', d: 3.8, k: 'Hotovo. Odpoveď odošle Bobby až po vašom súhlase.', z: [230, 70, 710, 470], m: [286, 80, 420, 460], p: [[0, 356, 499], [1.2, 330, 560]], koniec: 'Odpoveď je odoslaná' }
       ],
       [
-        { i: 'pc-cennik', d: 5.2, k: 'Cenník nahráte z Excelu alebo zo súboru CSV. Bobby z neho prečíta položky a ceny.', z: [0, 0, 996, 607], m: [560, 10, 430, 330],
+        { i: 'pc-cennik', d: 5.2, k: 'Cenník nahráte z Excelu alebo zo súboru CSV. Bobby z neho prečíta položky a ceny.', z: [180, 0, 806, 491], m: [560, 10, 430, 330],
           p: [[0, 700, 300], [1.2, 894, 43], [1.7, 894, 43, 1], [3.4, 960, 330]], r: [[.8, 2.1, 827, 24, 134, 37]],
           o: [{ s: [203, 180, 1, 340], na: [203, 173, 754, 360], do: 4.4, riadky: [[1.9, 173, 208], [2.1, 208, 244], [2.3, 244, 280], [2.5, 280, 316], [2.7, 316, 352], [2.9, 352, 388], [3.1, 388, 424], [3.3, 424, 460], [3.5, 460, 497], [3.7, 497, 533]] }] },
         { i: 'pc-cennik', d: 5, k: 'Pri každej položke vidíte kód, jednotku a cenu bez DPH aj s DPH. Ľahko ju nájdete aj cez hľadanie.', z: [185, 0, 800, 487], m: [190, 8, 420, 428],
@@ -56,12 +57,13 @@
           p: [[0, 248, 119], [1.8, 894, 455], [2.7, 894, 455, 1]], r: [[1.4, 4.5, 831, 436, 128, 38]] }
       ],
       [
-        { i: 'pc-domov', d: 3.4, k: 'Domov ukáže celý deň: plán, poštu, doklady, úlohy, odpovede na schválenie aj chat.', z: [0, 0, 996, 607], m: [195, 70, 520, 520],
-          p: [[0, 600, 420], [3, 340, 250]] },
-        { i: 'pc-domov-svetlo', d: 2.6, k: 'Domov ukáže celý deň: plán, poštu, doklady, úlohy, odpovede na schválenie aj chat.', z: [0, 0, 996, 607], m: [195, 70, 520, 520],
+        { i: 'pc-domov', d: 3.4, k: 'Domov ukáže, čo vás dnes čaká: úlohy, správy aj platby.', z: [192, 0, 540, 329], m: [195, 70, 520, 520],
+          p: [[0, 600, 300], [3, 340, 250]] },
+        { i: 'pc-domov-svetlo', d: 2.6, k: 'Domov ukáže, čo vás dnes čaká: úlohy, správy aj platby.', z: [192, 0, 540, 329], m: [195, 70, 520, 520],
           p: [[0, 340, 250], [1, 330, 210], [1.8, 330, 210, 1]], r: [[.6, 2.4, 201, 76, 247, 248]] },
         { i: 'pc-plan', d: 5.6, k: 'Plán zoradí odpovede, platby a úlohy podľa dní. Vybavené veci označíte ako hotové.', z: [180, 0, 806, 500], m: [188, 8, 535, 545],
-          p: [[0, 330, 210], [1.6, 648, 160], [3.4, 602, 254], [4.6, 860, 172]], r: [[1, 2.6, 194, 128, 518, 152], [2.8, 4.2, 575, 193, 56, 74], [4.3, 5.4, 749, 128, 219, 88]] }
+          p: [[0, 330, 210], [1.6, 648, 160], [3.4, 602, 254], [4.6, 860, 172]], r: [[1, 2.6, 194, 128, 518, 152], [2.8, 4.2, 575, 193, 56, 74], [4.3, 5.4, 749, 128, 219, 88]],
+          o: [{ s: [738, 232, 1, 68], na: [745, 230, 228, 72], do: 99 }] }
       ],
       [
         { i: 'pc-ulohy', d: 4.4, k: 'Úlohy a termíny máte v prehľadnom kalendári.', z: [180, 0, 806, 491], m: [192, 112, 500, 380],
@@ -70,12 +72,16 @@
           p: [[0, 445, 324], [1.6, 880, 340], [2.6, 880, 340, 1]], r: [[1.2, 4.2, 827, 324, 107, 31]] }
       ],
       [
-        { i: 'pc-chat', d: 3.6, k: 'V chate sa pýtate na vlastné údaje. Napríklad čo si chce objednať zákazníčka.', z: [430, 200, 560, 341], m: [620, 200, 360, 330],
-          p: [[0, 700, 560], [3, 860, 330]], r: [[1.2, 3.3, 766, 243, 188, 68]],
-          o: [{ s: [748, 244, 1, 66], na: [760, 240, 198, 74], do: .9 }, { s: [934, 325, 1, 180], na: [440, 316, 490, 196], do: 99 }] },
-        { i: 'pc-chat', d: 5.4, k: 'Bobby odpovie z uložených správ a ukáže, odkiaľ informáciu má.', z: [430, 200, 560, 341], m: [432, 312, 500, 210],
-          p: [[0, 860, 330], [2.4, 800, 440], [4.6, 760, 480]], r: [[2.2, 5.1, 454, 394, 457, 97]],
-          o: [{ s: [934, 325, 1, 180], na: [440, 316, 490, 196], do: .8 }] }
+        { i: 'pc-doklady', d: 5.4, k: 'Do poľa napíšete meno firmy, sumu alebo iba časť slova. Pri dokladoch Bobby ukáže aj súčet a koľko zostáva zaplatiť.', z: [180, 60, 806, 491], m: [188, 130, 450, 330],
+          p: [[0, 700, 480], [1, 440, 170], [1.4, 440, 170, 1], [3, 660, 245]], r: [[.6, 2.6, 194, 152, 780, 34], [3, 5.2, 201, 279, 429, 39]],
+          h: ['energo', 228, 169, 1.6], u: [[2.8, 193, 79, 783, 63], [2.8, 201, 320, 431, 128], [2.8, 194, 462, 443, 145], [2.8, 655, 248, 320, 359]] },
+        { i: 'pc-dorucene', d: 5, k: 'V pošte hľadáte podľa odosielateľa aj podľa slova z textu správy.', z: [180, 0, 806, 491], m: [190, 60, 400, 390],
+          p: [[0, 660, 245], [.9, 440, 91], [1.3, 440, 91, 1], [2.8, 640, 225]], r: [[.6, 2.5, 194, 74, 780, 33], [2.8, 4.8, 201, 184, 763, 62]],
+          h: ['polic', 228, 91, 1.5], u: [[2.6, 204, 258, 762, 286]] },
+        { i: 'pc-plan', d: 5, k: 'Hľadať môžete aj v Pláne a v Kalendári. Úlohu či platbu tak nájdete hneď.', z: [180, 0, 806, 491], m: [188, 60, 535, 390],
+          p: [[0, 640, 225], [.9, 440, 94], [1.3, 440, 94, 1], [2.8, 500, 240]], r: [[.6, 2.5, 194, 77, 780, 33], [2.8, 4.8, 200, 190, 505, 38]],
+          h: ['energo', 228, 94, 1.5], u: [[2.6, 200, 136, 505, 53], [2.6, 200, 230, 505, 47], [2.6, 193, 290, 520, 317]],
+          o: [{ s: [738, 232, 1, 68], na: [745, 230, 228, 72], do: 99 }] }
       ]
     ]
   };
@@ -186,6 +192,18 @@
           kus(o.s, x, y, w, h);
         }
         c.globalAlpha = povodna;
+      }
+      for (const [od, x, y, w, h] of k.u || []) {
+        c.fillStyle = `rgba(11,22,43,${.86 * plynulo((t - od) / .5) * c.globalAlpha})`;
+        c.fillRect(x, y, w, h);
+      }
+      if (k.h) {
+        const [text, x, y, od] = k.h;
+        const napisane = text.slice(0, Math.max(0, Math.floor((t - od) / .16)));
+        if (t > od) kus([440, y - 11, 1, 22], x - 3, y - 11, 200, 22);
+        c.fillStyle = '#eaf1fb'; c.textAlign = 'left'; c.font = '11px "Segoe UI", Inter, sans-serif';
+        c.fillText(napisane, x, y + 4);
+        if (t > od - .3 && t % 1 < .6) c.fillRect(x + c.measureText(napisane).width + 1.5, y - 7, 1, 14);
       }
       return true;
     }
@@ -407,8 +425,8 @@
   });
 
   // Zväčšené obrazovky počítača.
-  const galeria = [['pc-dorucene', 'Doručené'], ['pc-odpoved', 'Odpoveď s cenami'], ['pc-potvrdenie', 'Potvrdenie pred odoslaním'], ['pc-cennik', 'Cenník'], ['pc-doklady', 'Doklady'], ['pc-podklady', 'Podklady pre účtovníka'], ['pc-domov', 'Domov'], ['pc-plan', 'Plán'], ['pc-ulohy', 'Úlohy'], ['pc-chat', 'Chat']];
-  const rovnake = { 'pc-odpoved-ceny': 'pc-odpoved', 'pc-domov-svetlo': 'pc-domov' };
+  const galeria = [['pc-dorucene', 'Doručené'], ['pc-odpoved', 'Odpoveď s cenami'], ['pc-potvrdenie', 'Potvrdenie pred odoslaním'], ['pc-cennik', 'Cenník'], ['pc-doklady', 'Doklady'], ['pc-podklady', 'Podklady pre účtovníka'], ['pc-plan', 'Plán'], ['pc-ulohy', 'Úlohy']];
+  const rovnake = { 'pc-odpoved-ceny': 'pc-odpoved', 'pc-domov': 'pc-plan', 'pc-domov-svetlo': 'pc-plan' };
   const dialog = document.querySelector('dialog');
   const lupa = dialog.querySelector('.zoom-area');
   let miesto = 0;
