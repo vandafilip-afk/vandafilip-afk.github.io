@@ -314,6 +314,8 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
 }
 /* Reklama na konci úvodnej stránky */
 .reklama { display:grid; grid-template-columns:1fr minmax(0,21rem); justify-content:space-between; align-items:center; gap:8%; padding-block:1rem 6rem }
+.reklama-zrkadlo { grid-template-columns:minmax(0,21rem) 1fr }
+.reklama-zrkadlo .reklama-video { order:-1 }
 .reklama h2 { font-size:clamp(2rem,4vw,3.6rem); text-wrap:balance }
 .reklama-info { color:#a4b4cd; font-size:.95rem; max-width:33rem }
 .reklama-video { position:relative }
