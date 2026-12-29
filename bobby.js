@@ -30,3 +30,19 @@ function highlightSection() {
 }
 window.addEventListener('scroll', highlightSection, { passive: true });
 highlightSection();
+
+// Reklama: veľké tlačidlo spustí video, ďalej ho riadia ovládače prehliadača.
+const advert = document.querySelector('.reklama video');
+if (advert) {
+  const playAdvert = document.querySelector('.reklama-hrat');
+  // Ovládače sa ukážu až po spustení, aby neboli na obrázku dve tlačidlá.
+  advert.controls = false;
+  advert.addEventListener('play', () => {
+    playAdvert.hidden = true;
+    advert.controls = true;
+  });
+  playAdvert.addEventListener('click', () => {
+    advert.play();
+    advert.focus();
+  });
+}
