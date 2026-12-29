@@ -381,6 +381,7 @@
       e.preventDefault();
       vyber(n);
       if (!tichy.matches) chcem = true;
+      if (!vidno) okno.scrollIntoView({ block: 'nearest' });
       spusti();
       if (!chcem) stoj();
     }));
