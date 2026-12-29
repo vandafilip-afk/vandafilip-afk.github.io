@@ -249,6 +249,7 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
 .workflow article { padding-left:1.7rem; border-left:2px solid #4285b1 }
 .workflow article+article { margin-top:2rem }
 .workflow article:nth-child(2) { border-color:#698bff }
+.workflow article:nth-child(3) { border-color:#7d87f8 }
 .workflow article:last-child { border-color:#9c80f4 }
 .workflow p { margin-top:.55rem; font-size:1rem; max-width:36rem }
 .workflow h3 { font-size:1.24rem; line-height:1.4; letter-spacing:-.025em }
