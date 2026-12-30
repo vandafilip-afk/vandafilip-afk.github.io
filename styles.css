@@ -282,15 +282,15 @@ details p { color: var(--muted); margin-top: .85rem; max-width: 41rem }
   background:linear-gradient(transparent,#060d1e6b 3.5rem,#060d1ed9 9rem,#060d1ed9 calc(100% - 9rem),#060d1e6b calc(100% - 3.5rem),transparent) }
 .home main > .hero::before { top:0; background:linear-gradient(#060d1eb8 calc(100% - 9rem),#060d1e6b calc(100% - 3.5rem),transparent) }
 .home main > .reklama { padding-block:4rem }
-.medzera { height:115vh; height:115svh; display:flex; align-items:flex-end; justify-content:center; padding-bottom:12rem }
-.medzera p { padding:.5rem 1.1rem; border-radius:.9rem; background:#060d1ec4; text-align:center; font-size:.95rem; font-weight:600; line-height:1.4 }
-.medzera small { display:block; font-size:.78rem; font-weight:400; color:#cbd7ea }
+.medzera { height:115vh; height:115svh; display:flex; align-items:flex-end; justify-content:flex-end; padding:0 1.25rem 11rem }
+.medzera p { font-size:.7rem; line-height:1.45; text-align:right; color:#e6eefb; text-shadow:0 0 .2em #060d1e,0 0 .5em #060d1ecc }
+.medzera small { display:block; font-size:.62rem }
 .home .footer { background:#0a142aeb }
 .home .footer .autori { grid-column:1/-1; font-size:.8rem; line-height:1.55; color:#a4b4cd; max-width:62rem }
 @media (max-width: 760px) {
   .home main > section::before { inset-block:-6rem; background:linear-gradient(transparent,#060d1e6b 2.5rem,#060d1ed9 6rem,#060d1ed9 calc(100% - 6rem),#060d1e6b calc(100% - 2.5rem),transparent) }
   .home main > .hero::before { top:0; background:linear-gradient(#060d1eb8 calc(100% - 6rem),#060d1e6b calc(100% - 2.5rem),transparent) }
-  .medzera { height:100vh; height:100svh; padding-bottom:8.5rem }
+  .medzera { height:100vh; height:100svh; padding:0 .8rem 7.5rem }
 }
 .home .caption small { color:#c3d0e6 }
 /* Ukážky používania */
